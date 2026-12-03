@@ -4,6 +4,7 @@ nome = input('Digite seu nome: ')
 peso = float(input('Digite seu peso'))
 altura  = float (input('Digite sua altura'))
 imc = peso / (altura * altura)
+
 print("Seu imc é:", imc)
 print (f'Senhor (a) {nome} Seu imc é:{imc:.2f}')
 if imc < 18.5: 
