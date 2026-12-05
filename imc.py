@@ -2,7 +2,7 @@
 # Pojeto: IMC
 
 # streamlit
-import streamlist as st
+import streamlit as st
 
 # título
 st.title("Calculadora de IMC")
